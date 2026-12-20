@@ -37,9 +37,26 @@ de resultados en Tableau.
 - results: archivos de resultados.
 - docs: documentación.
 
-### Versiones del entorno
+## Datos del proyecto
 
-- Imagen base: jupyter/pyspark-notebook:latest
+Los datos originales han sido proporcionados por FinPlus.
+
+Cada integrante debe crear una carpeta data en la raíz
+del proyecto y copiar los siguientes archivos:
+
+- CLIENTS.csv
+- BEHAVIOURAL.csv
+- Data_Dictionary.xlsx
+
+Docker monta esta carpeta en /home/jovyan/data.
+
+Los datos originales no se subirán al repositorio.
+La carpeta data está excluida mediante .gitignore.
+
+## Versiones del entorno
+
+- Imagen base: jupyter/pyspark-notebook fijada por digest
+  (sha256:58377aaa152b741e244f201679f96d909a024ea337088cc276b0ee32ab3f076f)
 - Python: 3.11.6
 - Apache Spark / PySpark: 3.5.0
 - Scala: 2.12.18
@@ -50,4 +67,6 @@ de resultados en Tableau.
 
 Nota: PySpark viene incluido con Spark en la imagen base
 (no se instala con pip).
+
+
 
