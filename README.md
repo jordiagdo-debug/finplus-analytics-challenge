@@ -29,6 +29,14 @@ de resultados en Tableau.
 5. Conectar VS Code con el servidor de Jupyter.
 6. Seleccionar el kernel de Python 3.
 
+## Orden de ejecución y reproducibilidad
+
+Los ficheros `CLIENTS.csv`, `BEHAVIOURAL.csv`, `Data_Dictionary.xlsx` y los datasets en `data/processed/` (Parquet) no se versionan en GitHub. Coloca los datos de entrada en el volumen montado en `/home/jovyan/data/` antes de ejecutar el pipeline:
+
+1. **`notebooks/01_ETL.ipynb`** (Lucas): ingesta en PySpark, controles de calidad, corrección de `CREDIT_CARD_BALANCE`, integración por `CLIENT_ID` y escritura de Parquet en `/home/jovyan/data/processed/`.
+2. **`notebooks/02_EDA.ipynb`** (Javier): lectura de `processed/clientes_integrados`, contraste de hipótesis y cálculo de KPIs iniciales.
+3. **`notebooks/03_Machine_Learning.ipynb`** (Pablo): análisis del desbalanceo de `NON_COMPLIANT_CONTRACT`, revisión temporal de `DATE` y formulación inicial del problema.
+
 ## Organización
 
 - notebooks: código del proyecto.
