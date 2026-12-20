@@ -109,3 +109,11 @@ Los modelos corresponden a un experimento de
 clasificación retrospectiva y no están validados
 para predecir incumplimientos futuros.
 
+## Dashboard
+
+Se ha desarrollado un dashboard interactivo en Tableau Public para visualizar los principales indicadores y distribuciones de los clientes.
+
+- **Archivo:** `dashboard/FinPlus_Public.twbx`
+- **Responsable:** Jordi
+- **Contenido principal:** KPIs (Total de clientes, Cobertura, Ingresos e Importe), distribución de clientes, ingresos y cuotas por clase, clase 1 por producto y pagos por clase, con filtros interactivos.
+

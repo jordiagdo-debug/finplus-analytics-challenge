@@ -35,5 +35,5 @@
 | Evaluación de modelos | Pablo | Completada |
 | Interpretación de resultados | Javier | Completada |
 | Revisión e integración | Jordi | Completada |
-| Dashboard | Javier | Pendiente |
+| Dashboard | Jordi | Completada |
 | Entrega final | Todos | Pendiente |
