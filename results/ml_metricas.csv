@@ -1,0 +1,4 @@
+modelo,TP,TN,FP,FN,accuracy,precision,recall,f1
+Baseline,0,29803,0,2610,0.9195,0,0.0,0
+Regresion logistica,0,29803,0,2610,0.9195,0,0.0,0
+Arbol de decision,0,29803,0,2610,0.9195,0,0.0,0
