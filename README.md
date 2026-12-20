@@ -76,5 +76,36 @@ La carpeta data está excluida mediante .gitignore.
 Nota: PySpark viene incluido con Spark en la imagen base
 (no se instala con pip).
 
+## Machine Learning
 
+Hemos desarrollado un problema de clasificación
+utilizando NON_COMPLIANT_CONTRACT como variable objetivo.
+
+Las variables seleccionadas inicialmente son
+TOTAL_INCOME y AMOUNT_PRODUCT.
+
+Los datos se han dividido aproximadamente en un 80 %
+para entrenamiento y un 20 % para evaluación,
+manteniendo la proporción de las clases.
+
+Hemos comparado tres enfoques:
+
+- Baseline de la clase mayoritaria.
+- Regresión logística.
+- Árbol de decisión.
+
+Los resultados se han evaluado mediante accuracy,
+precision, recall y F1.
+
+Los tres enfoques han obtenido una accuracy del 91,95 %,
+pero ninguno detecta los casos de la clase minoritaria.
+
+El código se encuentra en 03_Machine_Learning.ipynb.
+
+Las métricas se encuentran en results/ml_metricas.csv
+y su interpretación en docs/resultados_ml.md.
+
+Los modelos corresponden a un experimento de
+clasificación retrospectiva y no están validados
+para predecir incumplimientos futuros.
 

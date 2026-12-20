@@ -25,3 +25,15 @@
 - Confirmar codificación exacta de `NON_COMPLIANT_CONTRACT` en `Data_Dictionary.xlsx` y validar ausencia de leakage temporal.
 - Ejecutar la fase de Machine Learning (baseline, validación y métricas — Checkpoint 5).
 - Desarrollar el dashboard ejecutivo (mínimo 4 KPIs y 5 visualizaciones — Checkpoint 6) y preparar la defensa de 10 minutos (Checkpoint 7).
+
+## Checkpoint 5 - Machine Learning
+
+| Tarea | Responsable | Estado |
+|---|---|---|
+| Preparación de datos para ML | Lucas | Completada |
+| Entrenamiento de modelos | Pablo | Completada |
+| Evaluación de modelos | Pablo | Completada |
+| Interpretación de resultados | Javier | Completada |
+| Revisión e integración | Jordi | Completada |
+| Dashboard | Javier | Pendiente |
+| Entrega final | Todos | Pendiente |
